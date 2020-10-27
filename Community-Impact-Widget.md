@@ -1,9 +1,9 @@
 This widget shows the community impact made by the logged in user or chain with the most recent on top. This impact info will show the community impact made for the whole chain. This widget can show all nonprofits or one.
 
-##Constructor options: 
+## Constructor options: 
 * [base widget options]
 
-##Render method argument (args):
+## Render method argument (args):
 ### Optional argument:
 * nonprofit (int) - The ID of the nonprofit to view impact information 
 
