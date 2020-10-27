@@ -17,7 +17,7 @@ This widget shows the community impact made by the logged in user or chain with 
 **Optional argument:**
 * nonprofit (int) - The ID of the nonprofit to view impact information 
 
-## Example
+## Example Script
     
     <script src="https://[domain]/static/core/js/widgets.js"></script>
     <script>
@@ -29,4 +29,7 @@ This widget shows the community impact made by the logged in user or chain with 
            widget.render({nonprofit});
     </script>
 
-
+## Example Community Impact
+* [Sample Site](https://store.sdk.beamimpact.com/community/)
+* [Sunscoop](https://sunscoop.com/pages/about)
+* [18 East](https://18east.co/pages/about)
