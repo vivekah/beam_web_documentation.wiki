@@ -1,7 +1,4 @@
-## JavaScript Transaction Processing 
 
-
-## API Transaction Processing
 > Endpoint: POST: /nonprofits/transaction/  
  > Authorization Header: Authorization: Api-Key <chain_api_key>  
 > **NB:** The API Key should be in the form <prefix>.<hashed_key>, not be revoked, and be associated with a Chain that is not marked as deleted. Any attempt to access the endpoint with an (even un-revoked) API Key associated with a Chain that has been deleted or a revoked API Key will result in an HTTP 403 Permission Denied error.
