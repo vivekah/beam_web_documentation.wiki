@@ -20,3 +20,7 @@ The Beam web integration SDK enables brands to connect with their customers over
 * Where: with Nonprofit Favoriting (only before checkout)
 * What: You  can let a customer “match” the amount their donating once that customer has made a certain amount of impact already (i.e. they’ve driven 0 in donations)
 * How: [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget)
+
+
+## Suggested Flow
+Checkout the [use case summary](https://github.com/vivekah/beam_web_documentation/wiki/Use-Case-Summary)
