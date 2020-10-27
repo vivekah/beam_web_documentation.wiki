@@ -51,3 +51,5 @@ This widget should be embedded at the end of a successful checkout flow. This wi
 ![Minimal UI Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-08+at+4.33.58+PM.png)
 **Default UI**
 ![Default UI Impact OverView Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.53.32+PM.png)
+**Default UI with customizations**
+![Default UI with customizations screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screenshot+2020-10-21+at+9.06.14+PM.png)
