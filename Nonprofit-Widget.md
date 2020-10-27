@@ -12,8 +12,9 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 ### Optional fields:
 * store (string) - The ID of a store whose list of nonprofits to fetch
 * user (string) - The Beam-specific ID of a user or email of customer whose impact and last supported nonprofit to fetch
-* postal_code (string, max length 10) - The ZIP or postal code of the user, ignored if store is given
-* country_code (string, max length 2) - The ISO country code of the given postal code, defaults to "US", ignored if store is given or if * postal_code is not given
+* postalCode (string, max length 10) - The ZIP or postal code of the user, ignored if store is given
+* countryCode (string, max length 2) - The ISO country code of the given postal code, defaults to "US", ignored if store is given or if * postal_code is not given
+* showCommunityImpact (string) - Whether or not to show community impact percentage rather than personal impact percentages.
 
 ## Widget properties
 * transactionData (object) - Transaction data emitted by the widget.
