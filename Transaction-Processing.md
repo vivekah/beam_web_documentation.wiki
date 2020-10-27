@@ -1,6 +1,6 @@
 
 ## Javascript Transaction Processing 
-> base url prod.sdk.beamimpact.com  
+> base url wprod.sdk.beamimpact.com
 > Authentication Header: X-WIDGET-ID (Use widget ID as value for this HTTP header)
 
 ## API Transaction Processing
