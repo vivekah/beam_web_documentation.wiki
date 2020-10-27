@@ -1,7 +1,7 @@
 ## Constructor options: 
 * **[[base widget options]](https://github.com/vivekah/beam_web_documentation/wiki/Widgets#to-initialize-a-widget)**
 * **userDidMatchCallback** (function) - This callback function takes two arguments; matched (Whether or not the user matched donation) and amount (The donation amount matched. Defaults to zero if matched value is false)
-selectedNonprofitCallback (function): This is a callback function called after a nonprofit is selected. This callback method takes the newly selected nonprofit and store as arguments. This is a perfect place to use one click feature. Posting and cancellation of transactions now support widget ID authentication. To post or cancel transactions in the frontend, you can use the function.
+* **selectedNonprofitCallback** (function): This is a callback function called after a nonprofit is selected. This callback method takes the newly selected nonprofit and store as arguments. This is where transactions should be posted.
 * **isPreCheckout** (bool) - This tells nonprofit widget whether or not it’s embedded on a page before the checkout page(pre-checkout). Defaults to false.
 Note: If isPreCheckout is set to true and the requested data for rendering has last_nonprofit set to null, then nothing will be displayed.  
 
@@ -35,33 +35,17 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
                 }
             });
 
-            // get widget render arguments
-            function getArgs() {
-                let storeId = document.getElementById("store-id");
-                let userId = document.getElementById("user-id");
-                let postalCode = document.getElementById("postal-code");
-                let countryCode = document.getElementById("country-code");
-                let total = parseFloat(document.getElementById("cart-total"));
-    
-                return {
+            // initial call to render
+            widget.render({
                     store: storeId,
                     user: userId,
                     postalCode: postalCode,
                     countryCode: countryCode,
                     cartTotal: total
-                }
-            }
-           
-            // initial call to render
-            widget.render(getArgs());
+                });
 
             // any change in widget argos requires a render call
-            document.getElementById("add-product-button").addEventListener("click", () =>     {
-                // logic to add a product
-                widget.render(getArgs());
-            });
-
-            // pass data to backend for posting transaction details to beam RESTful API
+            // pass data to backend for posting transaction details to Beam RESTful API
             document.getElementById("make-payment").addEventListener("click", () => {
                // get transaction details
                let data = widget.transactionData;
