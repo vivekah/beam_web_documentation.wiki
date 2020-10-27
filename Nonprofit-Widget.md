@@ -12,9 +12,9 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 ### Optional fields:
 * store (string) - The ID of a store whose list of nonprofits to fetch
 * user (string) - The Beam-specific ID of a user or email of customer whose impact and last supported nonprofit to fetch
-* postalCode (string, max length 10) - The ZIP or postal code of the user, ignored if store is given
-* countryCode (string, max length 2) - The ISO country code of the given postal code, defaults to "US", ignored if store is given or if * postal_code is not given
-* showCommunityImpact (string) - Whether or not to show community impact percentage rather than personal impact percentages.
+* postal_code (string, max length 10) - The ZIP or postal code of the user, ignored if store is given
+* country_code (string, max length 2) - The ISO country code of the given postal code, defaults to "US", ignored if store is given or if * postal_code is not given
+* show_community_impact (bool) - If true, progress bars will show the community impact instead of personal impact. 
 
 ## Widget properties
 * transactionData (object) - Transaction data emitted by the widget.
@@ -24,6 +24,14 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 * user_did_match - Whether or not user matched donation (true or false)
 * user_match_amount - Amount matched (optional. Shows only when user_did_match is true)
 * isNewUser (bool) - Whether or not a user is new (never made a donation before) or repeat (made at least one donation before) customer
+
+## Available Themes 
+* default-nonprofit
+* minimal-ui-nonprofit
+
+### Theme Configs for theme 'default-nonprofit'
+* noWrap (bool) - Will show all nonprofits in horizontal line. Default is false and shows two nonprofits on top of two nonprofits
+* tileBorderRadius (String) -  Gives corner radius to the nonprofit cards (i.e. "0" means no corner radius)
 
 ## Example 
 
@@ -63,6 +71,5 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
                // persist data for later posting 
             });
     </script>
-
 
 
