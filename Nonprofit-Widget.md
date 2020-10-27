@@ -76,6 +76,8 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 ## Example Screenshots
 **Minimal UI**
 ![Minimal UI Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.52.57+PM.png)
+**Default UI with customizations**
+![Default UI with customizations screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+3.05.02+PM.png)
 **Default UI**
 ![Default UI](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.59.12+PM.png)
 **Default UI - Favorite**
