@@ -1,6 +1,7 @@
 ## Constructor options: 
 * **[[base widget options]](https://github.com/vivekah/beam_web_documentation/wiki/Widgets#to-initialize-a-widget)**
 * **userDidMatchCallback** (function) - This callback function takes two arguments; matched (Whether or not the user matched donation) and amount (The donation amount matched. Defaults to zero if matched value is false)
+* **forceMobileView** (bool): This will force the mobile version of the widget. Default is false
 * **selectedNonprofitCallback** (function): This is a callback function called after a nonprofit is selected. This callback method takes the newly selected nonprofit and store as arguments. This is where transactions should be posted. [Transaction Processing](https://github.com/vivekah/beam_web_documentation/wiki/Transaction-Processing)
 * **isPreCheckout** (bool) - This tells nonprofit widget whether or not it’s embedded on a page before the checkout page(pre-checkout). Defaults to false.
 Note: If isPreCheckout is set to true and the requested data for rendering has last_nonprofit set to null, then nothing will be displayed.  
@@ -27,7 +28,7 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 
 ## Available Themes 
 * default-nonprofit
-* minimal-ui-nonprofit
+* minimal-ui-nonprofit (forceMobileView must be true)
 
 ### Theme Configs for theme 'default-nonprofit'
 * noWrap (bool) - Will show all nonprofits in horizontal line. Default is false and shows two nonprofits on top of two nonprofits
