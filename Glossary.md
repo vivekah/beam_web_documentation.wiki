@@ -1,7 +1,7 @@
 ### User
 > The individual user of the SDK. The process of registering a user is outlined below. 
 ### Chain 
-> A brand, take to represent both brands with one or more brick-and-mortar storefront(s) and ecommerce brands
+> A brand, taken to represent both brands with one or more brick-and-mortar storefront(s) and ecommerce brands
 ### Store
 > The location where a transaction took place. For brands with a brick-and-mortar presence, “store” signifies an instance of each individual storefront per brand. If not applicable,(e.g., for an ecommerce brand), shipping post code will be used as a location indicator to signify “store.”
 ### Transaction 
