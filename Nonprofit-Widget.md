@@ -30,10 +30,20 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
      <script>
             let widget = new beamApps.NonprofitWidget({
                 widgetId: "3e58b83d075e486eb3980cfa27d6bce5",
+                themeConfig: {
+                    id: "default-nonprofit",
+                    textColor: "#000000",
+                    fontFamily: "inherit",
+                    gradientColors: ["#F05F65"],
+                    progressBarColors: [
+                      { color: "#F05F65", offset: "100%" }
+                    ]
+                }
                 userDidMatchCallback: (matched, amount) => {
                     // callback logic here
                 }
             });
+
 
             // initial call to render
             widget.render({
