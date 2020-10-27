@@ -1,4 +1,4 @@
-This widget shows the community impact made by the chain with the most recent on top. This impact info will show the community impact made for the whole chain. This widget can show all nonprofits or one.
+This widget shows the community impact made by the brand with the most recent on top. This impact info will show the community impact made for the whole brand. This widget can show all nonprofits or one.
 
 ### Constructor options: 
 * [base widget options]
