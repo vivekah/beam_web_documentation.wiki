@@ -8,7 +8,7 @@ All Beam widget classes are accessible through global variable window.beamApps. 
 * **widgetId** (string)- The widget ID for retrieving the data for rendering the widget.
 * **themeConfig** (object) - This is an object containing widget theming data.
 
-### Optional options: [base widget options] including
+### Base widget options
 * containerId (string) - The id of div that will contain widget. Defaults to "beam-widget-container"
 * textColor (string) - Hex color code of widget texts. Defaults to "#737373"
 * id (string) - The theme ID. This influences the way UI elements are displayed. Possible values are; default-nonprofit, lunchbox-nonprofit, * * default-impact-overview, luchbox-impact-overview
