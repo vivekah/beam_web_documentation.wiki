@@ -2,6 +2,16 @@ This widget shows the community impact made by the logged in user or chain with 
 
 ### Constructor options: 
 * [base widget options]
+* ThemeConfig 
+  * backgroundColor: "#fff",
+  * borderRadius: "10px",
+  * titleTextTransform: "none",
+  * hideBorders: false,
+  * hideTabs: false,
+  * percentageTextColor: "orange",
+  * showLink: true,
+  * linkTextFontSize: "small",
+  * underlineLink: true
 
 ### Render method argument (args):
 **Optional argument:**
