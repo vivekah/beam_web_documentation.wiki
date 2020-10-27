@@ -4,15 +4,15 @@ This widget should be embedded at the end of a successful checkout flow. This wi
 * [base widget options]
 * **communityImpactUrl** (string) - This is the URL for the community impact page on the brand site.
 * **themeConfig** (from base widget options with additional params):
- * hidePersonalImpactLink (bool): This hides personal impact link when set to true. Defaults to false.
- * hideCommunityImpactLink (bool): This hides community impact link when set to true. Defaults to false.
- * headerTextFontSize (string): This is the font size of the header text. Defaults to small.
- * linkTextFontSize (string): This is the font size of the impact links (for both personal and community). Defaults to small.  * * * 
- * communityHeaderText (string): This is the header text for the community impact. Defaults to The <chain_name> Community’s Impact:.
- * personalHeaderText (string): This is the header text for the personal impact. Defaults to Your Impact:
- * communityLinkText (string): This is the text for the community impact link. Defaults to See all the impact by <chain_name> community.
- * personalLinkText (string): This is the text for the personal impact link. Defaults to Learn more about <chain_name>.
-
+  * hidePersonalImpactLink (bool): This hides personal impact link when set to true. Defaults to false.
+  * hideCommunityImpactLink (bool): This hides community impact link when set to true. Defaults to false.
+  * headerTextFontSize (string): This is the font size of the header text. Defaults to small.
+  * linkTextFontSize (string): This is the font size of the impact links (for both personal and community). Defaults to small.  * * * 
+  * communityHeaderText (string): This is the header text for the community impact. Defaults to The <chain_name> Community’s Impact:.
+  * personalHeaderText (string): This is the header text for the personal impact. Defaults to Your Impact:
+  * communityLinkText (string): This is the text for the community impact link. Defaults to See all the impact by <chain_name> community.
+  * personalLinkText (string): This is the text for the personal impact link. Defaults to Learn more about <chain_name>.
+  
 ## Render method arguments:
 ### Required argument:
 * user (string) - The Beam-specific ID of a user or email of customer
