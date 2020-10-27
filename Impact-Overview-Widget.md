@@ -23,7 +23,7 @@ This widget should be embedded at the end of a successful checkout flow. This wi
 * default-impact-overview
 * minimal-ui-impact-overview
 
-## Example
+## Example Script
     <script src="https://[domain]/static/core/js/widgets.js"></script>
     <script>
            let widget = new beamApps.ImpactOverviewWidget({
@@ -45,3 +45,8 @@ This widget should be embedded at the end of a successful checkout flow. This wi
            }
     </script>
 
+## Example Screenshots
+**Minimal UI**
+![Minimal UI Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-08+at+4.33.58+PM.png)
+**Default UI**
+![Default UI Impact OverView Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.53.32+PM.png)
