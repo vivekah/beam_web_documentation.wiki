@@ -31,6 +31,6 @@ Often embedded in pages like "About Us," or "Our Mission," the community impact 
     </script>
 
 ## Example Community Impact
-* [Sample Site](https://store.sdk.beamimpact.com/community/)
-* [Sunscoop](https://sunscoop.com/pages/about)
 * [18 East](https://18east.co/pages/about)
+* [Sunscoop](https://sunscoop.com/pages/about)
+* [Sample Site](https://store.sdk.beamimpact.com/community/)
