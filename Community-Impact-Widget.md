@@ -1,4 +1,5 @@
-This widget shows the community impact made by the brand with the most recent on top. This impact info will show the community impact made for the whole brand. This widget can show all nonprofits or one.
+Often embedded in pages like "About Us," or "Our Mission," the community impact widget provides a real-time view of all customers' collective progress towards a community goal for each nonprofit the brand supports. This widget can be configured to show community impact for all nonprofits or just one.
+
 
 ### Constructor options: 
 * [base widget options]
