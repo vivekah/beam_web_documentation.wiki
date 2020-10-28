@@ -1,4 +1,5 @@
-This widget should be embedded at the end of a successful checkout flow. This widget shows the last personal impact made by the user and a recent community impact made by a chain globally or specific to a non profit if a nonprofit value is specified.
+This widget should be embedded at the end of a successful checkout flow. This widget shows customers the direct impact of their purchase. It contains 2 progress bars tracking customer’s progress towards (a) a personal goal (e.g., funding 20 seedlings for a local urban farm), and (b) a community goal (e.g., funding 1,000 pounds of produce for local families)
+
 
 ## Constructor options: 
 * [base widget options]
