@@ -12,7 +12,7 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 
 ## Render method argument (object):
 ### Required field:
-* cart_total (decimal, max decimal places 2) - The cart-level spend of the transaction
+* cartTotal (decimal, max decimal places 2) - The cart-level spend of the transaction
 
 ### Optional fields:
 * store (string) - The ID of a store whose list of nonprofits to fetch
