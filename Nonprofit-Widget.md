@@ -23,7 +23,7 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 
 ## Widget properties
 * transactionData (object) - Transaction data emitted by the widget. This is posted to transaction endpoint to complete checkout flow.
-  -user - Beam specific user ID (optional if valid user info (Beam specific ID or email of customer) wasn’t provided as at the of rendering widget)
+ - user - Beam specific user ID (optional if valid user info (Beam specific ID or email of customer) wasn’t provided as at the of rendering widget)
   -nonprofit - Selected nonprofit (optional if nonprofit isn’t selected)
   -store - Store ID (not optional)
   -cart_total - Cart total (not optional)
