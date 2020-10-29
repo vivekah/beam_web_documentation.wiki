@@ -11,11 +11,12 @@ All Beam widget classes are accessible through global variable window.beamApps. 
 ### Base widget options
 * containerId (string) - The id of div that will contain widget. Defaults to "beam-widget-container"
 * textColor (string) - Hex color code of widget texts. Defaults to "#737373"
-* id (string) - The theme ID. This influences the way UI elements are displayed. Possible values are; default-nonprofit, lunchbox-nonprofit, * * default-impact-overview, luchbox-impact-overview
-* textColor (string): Hex color code of widget texts. Defaults to "#737373"
-* fontFamily: (string) - The font family to use for all widget texts. If a different value either than the default is provided, that font should be installed. Defaults to "poppins"
-* gradientColors: List of hex color codes for rendering widget gradient outline. The last hex color code in the list is used as the default theme color. Defaults to ["#F7CE68", "#FF944B"]
-* progressBarColors (array of stop color objects): This changes the colors shown for the progress bar. Default to the value:  
+* themeConfig (object) - This is an object containing widget theming data.
+  * id (string) - The theme ID. This influences the way UI elements are displayed. Possible values are; **default-nonprofit**, **lunchbox-nonprofit**, **default-impact-overview**, **luchbox-impact-overview**
+  * textColor (string): Hex color code of widget texts. Defaults to "#737373"
+  * fontFamily: (string) - The font family to use for all widget texts. If a different value either than the default is provided, that font should be installed. Defaults to "poppins"
+  * gradientColors: List of hex color codes for rendering widget gradient outline. The last hex color code in the list is used as the default theme color. Defaults to ["#F7CE68", "#FF944B"]
+  * progressBarColors (array of stop color objects): This changes the colors shown for the progress bar. Default to the value:  
 
             [
              {color: "#85bcd7", offset: "0%"},
@@ -24,6 +25,7 @@ All Beam widget classes are accessible through global variable window.beamApps. 
             ]
 
 * loadingScreenContent (string) - The content to show during widget rendering. Content can be a text or an HTML content. Defaults to "Please wait..."
+* forceMobileView (bool): This will force the mobile version of the widget. Default is false
 
 
 ## Widgets
