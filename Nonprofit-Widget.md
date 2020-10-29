@@ -24,11 +24,11 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 ## Widget properties
 * transactionData (object) - Transaction data emitted by the widget. This is posted to transaction endpoint to complete checkout flow.
   - user - Beam specific user ID (optional if valid user info (Beam specific ID or email of customer) wasn’t provided as at the of rendering widget)
-  -nonprofit - Selected nonprofit (optional if nonprofit isn’t selected)
-  -store - Store ID (not optional)
-  -cart_total - Cart total (not optional)
-  -user_did_match - Whether or not user matched donation (true or false)
-  -user_match_amount - Amount matched (optional. Shows only when user_did_match is true)
+  - nonprofit - Selected nonprofit (optional if nonprofit isn’t selected)
+  - store - Store ID (not optional)
+  - cart_total - Cart total (not optional)
+  - user_did_match - Whether or not user matched donation (true or false)
+  - user_match_amount - Amount matched (optional. Shows only when user_did_match is true)
 * isNewUser (bool) - Whether or not a user is new (never made a donation before) or repeat (made at least one donation before) customer
 
 ## Available Themes 
