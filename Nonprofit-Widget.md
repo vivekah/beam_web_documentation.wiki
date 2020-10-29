@@ -9,6 +9,19 @@ As an optional gamification feature, brands can let customers contribute their o
 * **isPreCheckout** (bool) - This tells nonprofit widget whether or not it’s embedded on a page before the checkout page(pre-checkout). Defaults to false.
 Note: If isPreCheckout is set to true and the requested data for rendering has last_nonprofit set to null, then nothing will be displayed.  
 
+###### Theme config options
+* **tileBorderRadius** (string) - This sets the border radius of the nonprofit tile. Defaults to `"10px"`.
+* **tileBackgroundColor** (string) - This sets the background colour of the nonprofit tile. Specifying this value will remove nonprofit image.
+* **tileTextColor** (string) - This sets the text colour of the nonprofit tile. Defaults to `"#fff"`.
+* **tileCauseFontSize** (string) - This sets the font size of the nonprofit cause text found at the top left corner of the tile. Defaults to `"x-small"`.
+* **tileNameFontSize** (string) - This sets the font size of the nonprofit name text. Defaults to `"medium"`.
+* **tileDescriptionFontSize** (string) - This sets the font size of the nonprofit impact description text. Defaults to `"small"`.
+* **tilePercentageFontSize** (string) - This sets the font size of the impact percentage text of nonprofit. Defaults to `"medium"`.
+* **selectedTileBackgroundColor** (string) - This sets background colour of the selected nonprofit tile (Favourited view). Specifying this value will remove selected nonprofit image.
+* **selectedTileDescriptionFontSize** (string) - This sets the font size of the goal description text of the selected nonprofit tile. Defaults to `"0.95em"`.
+* **selectedTileTextColor** (string) - This sets the text colour of the selected nonprofit tile texts. Defaults to `"#fff"`.
+
+
 ## Render method argument (object):
 ### Required field:
 * cartTotal (decimal, max decimal places 2) - The cart-level spend of the transaction
