@@ -11,6 +11,8 @@ All Beam widget classes are accessible through global variable window.beamApps. 
 ### Base widget options
 * containerId (string) - The id of div that will contain widget. Defaults to "beam-widget-container"
 * textColor (string) - Hex color code of widget texts. Defaults to "#737373"
+* loadingScreenContent (string) - The content to show during widget rendering. Content can be a text or an HTML content. Defaults to "Please wait..."
+* forceMobileView (bool): This will force the mobile version of the widget. Default is false
 * themeConfig (object) - This is an object containing widget theming data.
   * id (string) - The theme ID. This influences the way UI elements are displayed. Possible values are; **default-nonprofit**, **lunchbox-nonprofit**, **default-impact-overview**, **luchbox-impact-overview**
   * textColor (string): Hex color code of widget texts. Defaults to "#737373"
@@ -23,10 +25,6 @@ All Beam widget classes are accessible through global variable window.beamApps. 
              {color: "#fbeb63", offset: "50%"},
              {color: "#ff944b", offset: "100%"},
             ]
-
-* loadingScreenContent (string) - The content to show during widget rendering. Content can be a text or an HTML content. Defaults to "Please wait..."
-* forceMobileView (bool): This will force the mobile version of the widget. Default is false
-
 
 ## Widgets
 * [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget)
