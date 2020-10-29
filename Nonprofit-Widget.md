@@ -22,8 +22,8 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 * showCommunityImpact (bool) - If true, progress bars will show the community impact instead of personal impact. 
 
 ## Widget properties
-* transactionData (object) - Transaction data emitted by the widget.
-* user - Beam specific user ID (optional if valid user info (Beam specific ID or email of customer) wasn’t provided as at the of rendering widget)
+* transactionData (object) - Transaction data emitted by the widget. This is posted to transaction endpoint to complete checkout flow.
+** user - Beam specific user ID (optional if valid user info (Beam specific ID or email of customer) wasn’t provided as at the of rendering widget)
 * nonprofit - Selected nonprofit (optional if nonprofit isn’t selected)
 * store - Store ID (not optional)
 * user_did_match - Whether or not user matched donation (true or false)
