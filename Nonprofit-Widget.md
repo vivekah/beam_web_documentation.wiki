@@ -21,6 +21,14 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 * **selectedTileDescriptionFontSize** (string) - This sets the font size of the goal description text of the selected nonprofit tile. Defaults to `"0.95em"`.
 * **selectedTileTextColor** (string) - This sets the text colour of the selected nonprofit tile texts. Defaults to `"#fff"`.
 
+###### Theme config options (Minimal UI specific)
+* **headerTextPadding** (string) - This sets the padding around the header text of the nonprofit widget. Defaults to `"10px 0"`.
+* **headerTextBorder** (string) - This sets the border style of the header text of the nonprofit widget.
+* **headerTextMargin** (string) - This sets the margin around the header text of the nonprofit widget.
+* **tileBorderThickness** (string) - This sets the border thickness selected nonprofit card. Defaults to `"1px"`.
+* **tileBorderColor** (string) - This sets the border colour of the selected nonprofit card. Defaults to `"#000"`.
+* **poweredByPadding** (string) - This sets the padding at the top-right of the `Powered By Beam` text found at the top right corner of the selected nonprofit card. Defaults to `"15px"`.
+
 
 ## Render method argument (object):
 ### Required field:
