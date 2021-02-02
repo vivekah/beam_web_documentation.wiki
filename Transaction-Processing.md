@@ -25,3 +25,19 @@ POST: [base url]api/v1/nonprofits/transaction/
 ### Response Body(JSON):
 * transaction (int) - The ID of the transaction registered
 * user (string) - The Beam-specific ID of the new user created, if no user given
+
+
+## Example
+      The Brand site should have a way of posting transactionData property to the RESTful API POST /transaction/ endpoint after a successful 
+      checkout of purchased products or services. These details can be persisted and retrieved for posting after a successful checkout. 
+
+     def post_transaction(self, request):
+         data = json.loads(request.body)
+         //add user email to transaction data if present
+         if self.current_user:
+             data['email'] = self.current_user.email
+        token = request.GET.get('token', None)
+        response = requests.post('https://[domain]/api/v1/nonprofits/transaction/', json=data, headers={'Authorization': self.get_api_key()})
+        if response.status_code == 200:
+             return JsonResponse(response.json())
+        return HttpResponse(status=response.status_code)
