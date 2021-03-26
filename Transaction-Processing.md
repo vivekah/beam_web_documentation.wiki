@@ -8,7 +8,7 @@
 > Authorization Header: Authorization: Api-Key <chain_api_key>  
 > **NB:** The API Key should be in the form <prefix>.<hashed_key>, not be revoked, and be associated with a Chain that is not marked as deleted. Any attempt to access the endpoint with an (even un-revoked) API Key associated with a Chain that has been deleted or a revoked API Key will result in an HTTP 403 Permission Denied error.
 
-## Endpoint
+## Register a Transaction
 POST: [base url]api/v1/nonprofits/transaction/  
 
 ### Request Body(JSON): 
@@ -41,3 +41,17 @@ POST: [base url]api/v1/nonprofits/transaction/
         if response.status_code == 200:
              return JsonResponse(response.json())
         return HttpResponse(status=response.status_code)
+
+## Updating or Redeeming a Transaction
+PATCH: [base url]api/v1/nonprofits/transaction/redeem/
+
+### Request Body(JSON): 
+**Required fields:**
+* transaction (int) - The ID of the transaction whose donation to redeem
+* nonprofit (int) - The ID of the nonprofit the user selected to support with this transaction
+**Optional fields:**
+* nonprofit_position (non-negative int) - The zero-indexed position of the selected nonprofit in the list given to the user
+* promo (int) - The ID of a promo to apply to this purchase, must be valid for the given nonprofit and timestamp
+* user_did_match (boolean, defaults to False) - A boolean denoting whether or not the user chose to match the chain's donation to the nonprofit
+* user_match_amount (decimal, max decimal places 2, defaults to 0.00) - The amount the user chose to match, ignored if user_did_match is False, required if user_did_match is True
+
