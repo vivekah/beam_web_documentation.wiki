@@ -25,6 +25,8 @@ All Beam widget classes are accessible through global variable window.beamApps. 
              {color: "#fbeb63", offset: "50%"},
              {color: "#ff944b", offset: "100%"},
             ]
+  * headerBeamLogoMargin: This changes the margin from the line of the beam logo
+  * headerPartnerLogoMargin: This changes the margins of our partner's logo
 
 ## Widgets
 * [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget)
