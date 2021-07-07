@@ -1,4 +1,4 @@
-The Beam web integration SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. The integration achieves this by providing functionality for customers to donate part of each order to a nonprofit that they choose while checking out, at no extra cost. Customers love that they have a free way to give back to causes that matter to them and feel a deeper connection to brands that provide a sense of community around shared purpose, resulting in higher purchase frequency and average order value.
+The Beam SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. Our integration achieves this by allowing customers (a) choose a nonprofit where the brand will donate part of their purchase from a set of curated options, which can be tailored to be local to the customer, and (b) track their cumulative impact with every order towards quantifiable goals. Customers are motivated that they have a free way to tangibly make an impact for social issues they otherwise feel powerless to improve and feel a deeper connection to brands who've helped them do so, resulting in higher purchase frequency, average order value, and cart completion rate.
 
 ## Overview of Beam Capabilities
 **Nonprofit Favoriting**
@@ -8,7 +8,7 @@ The Beam web integration SDK enables brands to connect with their customers over
 
 **Impact / Rewards (based on user)**
 * Where: Profile or Order Confirmation
-* What: Customer sees their impact based on the carbon offset (e.g., protecting 20 tress in a local forest)
+* What: Customer sees their impact based on the personal and community goals for each nonprofit (e.g., protecting 20 tress in a local forest)
 * How: Personal Impact Widget and/or [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget)  
 
 **Impact of Brand Community**
