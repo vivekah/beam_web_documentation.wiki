@@ -1,6 +1,6 @@
-During or after the checkout process, the nonprofit widget allows the customer to “favorite” a nonprofit from a set of nonprofits pre-curated by the brand. The nonprofit widget has two states (a) nonprofit favoriting, on a customer's first order, and (b) repeat ordering, which reminds customers where part of their purchase is being donated and allows customers to change to a new favorite, if they are so inclined. 
+During or after the checkout process, the nonprofit widget allows the customer to choose a nonprofit from a set of nonprofits pre-curated by the brand, which can be tailored to be local to the customer’s location using a location identifier. The nonprofit widget has two states: (a) nonprofit favoriting, on a customer's first order, and (b) repeat ordering, where a customer’s favorite nonprofit is preselected, and the customer can change to an alternative, if they so choose. 
 
-As an optional gamification feature, brands can let customers contribute their own money when they’ve achieved a certain amount of progress. 
+As an optional gamification feature, brands can let customers contribute their own money (i.e., “match” the brand’s donation) when they’ve achieved a certain amount of progress in order to reach goals faster.
 
 ## Constructor options: 
 * **[[base widget options]](https://github.com/vivekah/beam_web_documentation/wiki/Widgets#to-initialize-a-widget)**
