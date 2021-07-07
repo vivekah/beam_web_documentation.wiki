@@ -32,12 +32,14 @@ This widget should be embedded at the end of a successful checkout flow. This wi
     <script>
            let widget = new beamApps.ImpactOverviewWidget({
                fontFamily: "inherit",
-               widget: "3e58b83d075e486eb3980cfa27d6bce5",
+               widget: widgetID,
                themeConfig: {
                   id: "minimal-ui-impact-overview",
                   fontFamily: "poppins",
                   textColor: "#333",
-                  gradientColors: ["#F7CE68", "#FF944B"],
+                  progressBarColors: [
+                      { color: "#5ed1ba", offset: "100%" },
+                  ],                  
                   tileBorderRadius: "0",
                   hideCommunityImpactLink: true
                 }
