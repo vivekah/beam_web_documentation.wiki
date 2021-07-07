@@ -17,16 +17,17 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 * **tileNameFontSize** (string) - This sets the font size of the nonprofit name text. Defaults to `"medium"`.
 * **tileDescriptionFontSize** (string) - This sets the font size of the nonprofit impact description text. Defaults to `"small"`.
 * **tilePercentageFontSize** (string) - This sets the font size of the impact percentage text of nonprofit. Defaults to `"medium"`.
-* **selectedTileBackgroundColor** (string) - This sets background colour of the selected nonprofit tile (Favourited view). Specifying this value will remove selected nonprofit image.
+* **selectedTileBackgroundColor** (string) - This sets background color of the selected nonprofit tile (Favorited view). Specifying this value will remove selected nonprofit image.
 * **selectedTileDescriptionFontSize** (string) - This sets the font size of the goal description text of the selected nonprofit tile. Defaults to `"0.95em"`.
-* **selectedTileTextColor** (string) - This sets the text colour of the selected nonprofit tile texts. Defaults to `"#fff"`.
+* **selectedTileTextColor** (string) - This sets the text color of the selected nonprofit tile texts. Defaults to `"#fff"`.
 
 ###### Theme config options (Minimal UI specific)
 * **headerTextPadding** (string) - This sets the padding around the header text of the nonprofit widget. Defaults to `"10px 0"`.
 * **headerTextBorder** (string) - This sets the border style of the header text of the nonprofit widget.
 * **headerTextMargin** (string) - This sets the margin around the header text of the nonprofit widget.
+* **HeaderText** (string) - This sets the header text of the nonprofit widget (can style with html/css).
 * **tileBorderThickness** (string) - This sets the border thickness selected nonprofit card. Defaults to `"1px"`.
-* **tileBorderColor** (string) - This sets the border colour of the selected nonprofit card. Defaults to `"#000"`.
+* **tileBorderColor** (string) - This sets the border color of the selected nonprofit card. Defaults to `"#000"`.
 * **poweredByPadding** (string) - This sets the padding at the top-right of the `Powered By Beam` text found at the top right corner of the selected nonprofit card. Defaults to `"15px"`.
 
 
@@ -40,6 +41,7 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 * postalCode (string, max length 10) - The ZIP or postal code of the user, ignored if store is given
 * countryCode (string, max length 2) - The ISO country code of the given postal code, defaults to "US", ignored if store is given or if **postalCode** is not given
 * showCommunityImpact (bool) - If true, progress bars will show the community impact instead of personal impact. 
+* lastNonprofitID (Int) - If not null, renders the widget with a nonprofit already selected
 
 ## Widget properties
 * transactionData (object) - Transaction data emitted by the widget. This is posted to transaction endpoint to complete checkout flow.
@@ -104,7 +106,4 @@ Note: If isPreCheckout is set to true and the requested data for rendering has l
 ![Minimal UI Screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.52.57+PM.png)
 **Default UI with customizations**
 ![Default UI with customizations screenshot](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+3.05.02+PM.png)
-**Default UI**
-![Default UI](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.59.12+PM.png)
-**Default UI - Favorite**
-![Default UI - favorite](https://beam-documentation-screenshots.s3-us-west-2.amazonaws.com/Screen+Shot+2020-10-27+at+2.53.48+PM.png)
+![Default UI with customizations screenshot](https://beam-documentation-screenshots.s3.us-west-2.amazonaws.com/Rainbo+Mushrooms+selection.gif)
