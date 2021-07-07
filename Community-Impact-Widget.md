@@ -24,13 +24,13 @@ Often embedded in pages like "About Us," or "Our Mission," the community impact 
     <script>
            let widget = new beamApps.CommunityImpactWidget({
                fontFamily: "inherit",
-               widgetId: "3e58b83d075e486eb3980cfa27d6bce5",
+               widgetId: widgetID,
            });
            let nonprofit = document.getElementById("selected-nonprofit");
            widget.render({nonprofit});
     </script>
 
 ## Example Community Impact
+* [Rainbo](https://rainbo.com/pages/our-story#community-impact)
 * [18 East](https://18east.co/pages/about)
 * [Sunscoop](https://sunscoop.com/pages/about)
-* [Sample Site](https://store.sdk.beamimpact.com/community/)
