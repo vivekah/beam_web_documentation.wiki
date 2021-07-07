@@ -24,6 +24,7 @@ This widget should be embedded at the end of a successful checkout flow. This wi
 ## Available Themes
 * default-impact-overview
 * minimal-ui-impact-overview
+* modern-ui-impact-overview
 
 ## Example Script
     <script src="https://[domain]/static/core/js/widgets.js"></script>
