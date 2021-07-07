@@ -6,7 +6,7 @@ The Beam SDK enables brands to connect with their customers over shared values, 
 * What: Customer can “favorite” 1 of max 4 nonprofits. If favorite has been set, customer will see an abbreviated view.
 * How: [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget)  
 
-**Impact / Rewards (based on user)**
+**Impact (based on user)**
 * Where: Profile or Order Confirmation
 * What: Customer sees their impact based on the personal and community goals for each nonprofit (e.g., protecting 20 tress in a local forest)
 * How: [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget)  
