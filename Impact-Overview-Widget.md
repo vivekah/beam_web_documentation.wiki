@@ -7,6 +7,7 @@ This widget should be embedded at the end of a successful checkout flow. This wi
 * **themeConfig** (from base widget options with additional params):
   * hidePersonalImpactLink (bool): This hides personal impact link when set to true. Defaults to false.
   * hideCommunityImpactLink (bool): This hides community impact link when set to true. Defaults to false.
+  * hideTabs (bool): This hides the default tabs in community impact when true (recommended).
   * headerTextFontSize (string): This is the font size of the header text. Defaults to small.
   * linkTextFontSize (string): This is the font size of the impact links (for both personal and community). Defaults to small.  * * * 
   * communityHeaderText (string): This is the header text for the community impact. Defaults to The <chain_name> Community’s Impact:.
