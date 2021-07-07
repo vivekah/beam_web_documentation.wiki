@@ -12,5 +12,5 @@ With every repeat purchase, the customer’s **favorited nonprofit is preselecte
 **Optional matching:** As an optional gamification feature, brands can let customers contribute their own money when they’ve achieved a certain amount of progress. When a customer is a certain percentage of the way to achieving a goal, they can unlock the ability to match the brand’s donation with their own to reach goals faster. If customers utilize this feature, the cost of the donation is added to the total amount they are charged.  
 
 ## Donation making: 
-Beam records all user selections and matches and reports them on a monthly or quarterly basis to the brand. The brand makes all donations owed in aggregate
+Beam records all user selections and matches, and the total amount owed to each nonprofit is reported in aggregate at a set cadence (typically, quarterly). Beam shares a link to an online portal for each nonprofit, where team members responsible for Accounting typically make donations in aggregate (time intensity is roughly 5 mins per  quarter).
 
