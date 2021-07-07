@@ -14,6 +14,7 @@ This widget should be embedded at the end of a successful checkout flow. This wi
   * personalHeaderText (string): This is the header text for the personal impact. Defaults to Your Impact:
   * communityLinkText (string): This is the text for the community impact link. Defaults to See all the impact by <chain_name> community.
   * tileBorderRadius (string): This is the corner radius for the tiles
+  * tileCardHeight (int): This is the height of the personal and community tiles
 
 ## Render method arguments:
 ### Required argument:
