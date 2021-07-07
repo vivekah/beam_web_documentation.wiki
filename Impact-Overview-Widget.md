@@ -1,4 +1,4 @@
-This widget should be embedded at the end of a successful checkout flow. This widget shows customers the direct impact of their purchase. It contains 2 progress bars tracking customer’s progress towards (a) a personal goal (e.g., funding 20 seedlings for a local urban farm), and (b) a community goal (e.g., funding 1,000 pounds of produce for local families)
+This widget should be embedded at the end of a successful checkout flow. This widget shows customers the direct impact of their purchase. It contains 2 progress bars tracking illustrating how the customers’ purchase helped them progress towards (a) a personal goal (e.g., funding 20 seedlings for a local urban farm), and (b) a community goal with all customers (e.g., funding 1,000 pounds of produce for local families). Below the personal progress bar,  there is a link allowing customers to learn more about the nonprofit they’ve supported, which often opens the nonprofit’s website in a new tab. Below the community progress bar, there is a link to navigate to the Community Impact Widget.
 
 
 ## Constructor options: 
