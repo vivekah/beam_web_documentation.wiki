@@ -9,7 +9,7 @@ The Beam SDK enables brands to connect with their customers over shared values, 
 **Impact / Rewards (based on user)**
 * Where: Profile or Order Confirmation
 * What: Customer sees their impact based on the personal and community goals for each nonprofit (e.g., protecting 20 tress in a local forest)
-* How: Personal Impact Widget and/or [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget)  
+* How: [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget)  
 
 **Impact of Brand Community**
 * Where: Mission or Give Back Page 
