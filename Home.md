@@ -17,4 +17,5 @@ The Beam SDK enables brands to connect with their customers over shared values, 
 * How: [Community Impact Widget](https://github.com/vivekah/beam_web_documentation/wiki/Community-Impact-Widget)
 
 ## Suggested Flow
-Check out the [use case summary](https://github.com/vivekah/beam_web_documentation/wiki/Use-Case-Summary)
+* Get Started with our [Quickstart Guide](https://github.com/vivekah/beam_web_documentation/wiki/Quickstart-Guide)
+* Check out the [use case summary](https://github.com/vivekah/beam_web_documentation/wiki/Use-Case-Summary)
