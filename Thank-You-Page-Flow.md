@@ -1,6 +1,8 @@
 # Thank You Page Flow
 On the thank you page after a customer has completed a transaction, the Beam thank you script can be easily integrated. If a customer has already selected a nonprofit in the cart, the thank you page will show the [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget). If a customer has not selected a nonprofit, the customer will see the option to select a nonprofit using the [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget). Once the customer clicks submit, the transaction will be updated with the customer's nonprofit selection and the thank you page will show the [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget).
 
+The pre-styled thank you script also takes care of [Transaction Processing](https://github.com/vivekah/beam_web_documentation/wiki/Transaction-Processing)
+
 ## Implementation of our pre-styled Thank you script 
 
 ```sh
