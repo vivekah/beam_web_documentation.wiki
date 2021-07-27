@@ -14,4 +14,4 @@ This guide gives quick steps to implement a basic Beam flow of nonprofit selecti
   Note: The transaction must be registered before the Impact Overview widget renders.
  
 ### (3 & 4) [Pre-Styled Thank You Flow](https://github.com/vivekah/beam_web_documentation/wiki/Thank-You-Page-Flow)
-  To combine steps 3 & 4 simply use our pre-styled Thank You Script option. 
+  To combine steps 3 & 4, simply use our pre-styled Thank You Script option. 
