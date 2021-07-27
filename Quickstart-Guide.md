@@ -11,5 +11,7 @@ This guide gives quick steps to implement a basic Beam flow of nonprofit selecti
 ### 4. Impact Tracking 
   Add the [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget) to the Order Confirmation page. 
 
-  Note: The transaction must be registered before the Impact Overview widget renders. 
-  
+  Note: The transaction must be registered before the Impact Overview widget renders.
+ 
+### (3 & 4) [Pre-Styled Thank You Flow] (https://github.com/vivekah/beam_web_documentation/wiki/Thank-You-Page-Flow)
+  To combine steps 3 & 4 simply use our pre-styled Thank You Script option. 
