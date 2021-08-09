@@ -17,5 +17,5 @@ This guide gives quick steps to implement a basic Beam flow of nonprofit selecti
   To combine steps 3 & 4, simply use our pre-styled Thank You Script option. 
 
 > Note: Our integration is designed to be as lightweight as possible, and Beam’s development team can further reduce development time by sharing a custom, pre-packaged theme ID specific to only your brand. The theme will reflect all configurations to align the styling of each Beam widget to the custom UI/UX we’ve aligned on in advance. This eliminates the need for any development time on your team’s end for configuration and simplifies the development process to 3 steps, which can typically be implemented in just 1-2 days: 
-
+>
 >Please contact us at alex@beamimpact.com if you're interested in pursuing this approach.
