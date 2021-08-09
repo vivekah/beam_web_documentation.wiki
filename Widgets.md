@@ -33,3 +33,4 @@ All Beam widget classes are accessible through global variable window.beamApps. 
 * [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget)
 * [Community Impact Widget](https://github.com/vivekah/beam_web_documentation/wiki/Community-Impact-Widget)
 * [Aggregate Community Impact Widget](https://github.com/vivekah/beam_web_documentation/wiki/Community-Aggregate-Widget)
+
