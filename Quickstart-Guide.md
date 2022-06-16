@@ -11,7 +11,7 @@ Please contact us at alex@beamimpact.com if you're interested in pursuing this a
  In the callback, save the id of the nonprofit selected in local storage. 
 
 ### 3. Register the transaction with Beam
-  The minimum information needed to send is user ID, cart total, nonprofit ID, store ID. You can register the transaction either from your js front end or from your api layer. Both are outlined in the [Transaction Processing](https://github.com/vivekah/beam_web_documentation/wiki/Transaction-Processing) page. 
+  The minimum information needed to send is user email, cart total, order ID, and delivery zip code. You can register the transaction either from your js front end or from your api layer. Both are outlined in the [Transaction Processing](https://github.com/vivekah/beam_web_documentation/wiki/Transaction-Processing) page. 
 
 ### 4. Impact Tracking 
   Add the [Impact Overview Widget](https://github.com/vivekah/beam_web_documentation/wiki/Impact-Overview-Widget) to the Order Confirmation page. 
