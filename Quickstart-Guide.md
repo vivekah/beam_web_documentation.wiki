@@ -8,7 +8,7 @@ Please contact us at alex@beamimpact.com if you're interested in pursuing this a
 
 ### 1. Get test or production credentials from your Beam contact. 
 ### 2. Add the [Nonprofit Widget](https://github.com/vivekah/beam_web_documentation/wiki/Nonprofit-Widget) to your cart page. 
- In the callback, save the id of the nonprofit selected in local storage. 
+ In the callback, you'll get the selected nonprofit information for possible CRM use. 
 
 ### 3. Register the transaction with Beam
   The minimum information needed to send is user email, cart total, order ID, and delivery zip code. You can register the transaction either from your js front end or from your api layer. Both are outlined in the [Transaction Processing](https://github.com/vivekah/beam_web_documentation/wiki/Transaction-Processing) page. 
