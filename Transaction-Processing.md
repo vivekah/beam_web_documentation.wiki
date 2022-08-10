@@ -117,4 +117,10 @@ PATCH: [base url]api/v1/nonprofits/transaction/redeem/
 * user_match_amount (decimal, max decimal places 2, defaults to 0.00) - The amount the user chose to match, ignored if user_did_match is False, required if user_did_match is True
 
 
+## Error Codes on Transaction APIs
+
+* 401 - Authorization Invalid
+* 400 - Object not found - Invalid request data
+* 500 - Server error
+
 
